@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "cases": 2368,
+  "counts": {
+    "v4-commands": 272,
+    "v4-extended": 1360,
+    "v4-groups": 192,
+    "v4-raster": 400,
+    "compositor": 144
+  },
+  "binarySha256": "805b7a2feedafca233f7db50a6ae2461f40f5efea42a343df8c50da58b91ec5e",
+  "sources": {
+    "lib/helpers/mcoimg_v4_codec.dart": "76c8b59532084ebeb2cef8c1abb30bee8127a42ac3c501a4f5e1cb6fcafa820a",
+    "lib/helpers/mcoimg_v4_model.dart": "4c12e2a8cbb89e0d36fa4c6090f30f331812ca71f150eae250f62f77b6837317",
+    "lib/helpers/mcoimg_v3_codec.dart": "a284bcec7b9040e5fe85fb9419b85f357cfea97a9e759cc43b46226dd39e9c87",
+    "lib/helpers/mcoimg_palette.dart": "0f4301aa6806310bf0be302caea3c3de887edd874385e633e5de90c4f22aea42",
+    "lib/helpers/mcoimg_dynamic_palettes.dart": "20ebe19bbf297ff8bfe8da590ae1ea08809817c46c61550ac8a9b7e17551a665",
+    "lib/helpers/mcoimg_types.dart": "fcbae7f2d34057824721c8c218d8fe3cce96c1ca09c2bfcca9a81a98db23495b",
+    "lib/widgets/mco_image_v4_view.dart": "52da1a000bf32fab6904ac6410fbe9c0219bfa77fb16b3377be3d99e8b98cbde",
+    "test/tools/export_mcoimg_shell_v4_render_test.dart": "b0c1ea4a80cd0325b6f886ccf48a808e9da08dab6593c63ae08628f349c677d2"
+  },
+  "inputCorpora": {
+    "mcoimg-windows/tests/fixtures/v4-commands/cases.bin": "36280807db6e8e29662cf99241dff3f55513ce27485ef01d0d187db608865e9c",
+    "mcoimg-windows/tests/fixtures/v4-extended/cases.bin": "30a4ca067875e82e33c41d99effcfd9c3140af1dbd1b5364b1586208c82aff45",
+    "mcoimg-windows/tests/fixtures/v4-groups/cases.bin": "becd5500b71c012c34d64e962af21a6febed0f1582446b11f9e5aecafd2c3a4c",
+    "mcoimg-windows/tests/fixtures/v4-raster/cases.bin": "9e6b4ab9f16eb46eef31fca5c18306964c1dd1604ace731e9fd288d5dd3fe011"
+  },
+  "originalSeedComparisons": 34,
+  "renderer": "Dart native canvas size, no AA/grid/selection, straight RGBA, alpha=0 RGB=0",
+  "coverageComplete": false,
+  "scope": "accepted non-text command corpora plus independent background/transparency/layer-order/clipping cases",
+  "remaining": [
+    "text glyph rendering",
+    "complete vector pixel coverage",
+    "native rendering"
+  ]
+}

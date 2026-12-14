@@ -1,0 +1,26 @@
+{
+  "schema": 1,
+  "cases": 21,
+  "sources": {
+    "tool/export_mcoimg_shell_scaled_desktop.dart": "71789d38d0158700a49cb35e4b6eb2874d32bcb31fc516cb5577835534abb6e8",
+    "lib/helpers/mcoimg_v4_codec.dart": "76c8b59532084ebeb2cef8c1abb30bee8127a42ac3c501a4f5e1cb6fcafa820a",
+    "lib/helpers/mcoimg_v4_model.dart": "4c12e2a8cbb89e0d36fa4c6090f30f331812ca71f150eae250f62f77b6837317",
+    "lib/widgets/mco_image_v4_view.dart": "52da1a000bf32fab6904ac6410fbe9c0219bfa77fb16b3377be3d99e8b98cbde",
+    "assets/fonts/Inter.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031"
+  },
+  "files": {
+    "raster-512.png": "651f250cbb8dcb5562459e6ea964ee372368a185feddbe05b139fc75466267dd",
+    "vectors-512.png": "cd17bece598b2e5c986ebb231752bac7b856b2c3b281fe74e20abea18488e2a0",
+    "text-512.png": "1591ff1a7f5b9557a6c719df1d4e294a021692b6a7a7931accca0171c5daac29",
+    "emoji-512.png": "3267f94ce3f2def50d516fd142480903efe546e84b35e5f7be288e31e4dc1607",
+    "raster-below-512.png": "d581c108a917f96ef2f7b59caa6d292f3b6da79d8faa23bcbe829c6043ca0cd9",
+    "raster-between-512.png": "b42ea32024fe77c4642ec3f80906b03adc9211db09605cf36b8878646ac8bb0d",
+    "groups-512.png": "d581c108a917f96ef2f7b59caa6d292f3b6da79d8faa23bcbe829c6043ca0cd9",
+    "cases.bin": "2ca079e713a4bee97d551d92e642b93d941ffad3e3149ae69cb9607bc49fc588"
+  },
+  "renderer": "Unchanged desktop Dart painter; 32x24 logical canvas -> 512x384; nearest reduction to 128x96 and 211x158",
+  "scenes": "Raster, vectors, tiny Inter text, emoji, interleaved layers and groups",
+  "record": "MCOSCL01/u32 count; u16 name/name, u32 input/input, u16 output width/height; per row u16 runs; u16 length/u32 RGBA",
+  "dartRuntime": "3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"windows_x64\"",
+  "nativeValidated": false
+}

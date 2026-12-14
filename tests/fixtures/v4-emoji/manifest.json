@@ -1,0 +1,37 @@
+{
+  "schema": 1,
+  "cases": 18,
+  "sources": {
+    "lib/helpers/mcoimg_v4_codec.dart": "76c8b59532084ebeb2cef8c1abb30bee8127a42ac3c501a4f5e1cb6fcafa820a",
+    "lib/helpers/mcoimg_v4_model.dart": "4c12e2a8cbb89e0d36fa4c6090f30f331812ca71f150eae250f62f77b6837317",
+    "lib/widgets/mco_image_v4_view.dart": "52da1a000bf32fab6904ac6410fbe9c0219bfa77fb16b3377be3d99e8b98cbde",
+    "assets/fonts/Inter.ttf": "29160a80ff49ddcab2c97711247e08b1fab27a484a329ce8b813d820dc559031",
+    "test/tools/export_mcoimg_shell_v4_emoji_test.dart": "04722e66ab8d2372ac9c279f346cfbb38eaf72e88b5c988680a77c0b5a9acb2b"
+  },
+  "binarySha256": "0d309a31d035624cd1c2e7a79848b0a7b4f68dba1d1f73accbeb104d45c560fa",
+  "previews": {
+    "emoji-0-a0.png": "209f6c426eba7c837ed1034379d0f287a11d328ab45dff8e7e0634ad844ae4d0",
+    "emoji-0-a1.png": "525812076f13fbd5f49d238d4a328ed6bbf3e7e09e4f47b67bd469cbfd9358b4",
+    "emoji-0-a2.png": "1fde71c0384ea05d53e4c25260fdd01c25d3b4bc2c42daf0a2e62a49d371db61",
+    "emoji-1-a0.png": "407cbb5186cfc5c3f1727171322af1f346a00f8b1173f7b7d26de472c43ebefb",
+    "emoji-1-a1.png": "610c5391c52c92146c766b8ae4b26a5c5ad13ea87bf3e1038640dbc81538c65f",
+    "emoji-1-a2.png": "d0dbdc795928167c0628ea9bb4d17054851ac03b218e9b5fb2b83704d4c2a7dc",
+    "emoji-2-a0.png": "407cbb5186cfc5c3f1727171322af1f346a00f8b1173f7b7d26de472c43ebefb",
+    "emoji-2-a1.png": "610c5391c52c92146c766b8ae4b26a5c5ad13ea87bf3e1038640dbc81538c65f",
+    "emoji-2-a2.png": "d0dbdc795928167c0628ea9bb4d17054851ac03b218e9b5fb2b83704d4c2a7dc",
+    "emoji-3-a0.png": "209f6c426eba7c837ed1034379d0f287a11d328ab45dff8e7e0634ad844ae4d0",
+    "emoji-3-a1.png": "525812076f13fbd5f49d238d4a328ed6bbf3e7e09e4f47b67bd469cbfd9358b4",
+    "emoji-3-a2.png": "1fde71c0384ea05d53e4c25260fdd01c25d3b4bc2c42daf0a2e62a49d371db61",
+    "emoji-4-a0.png": "8e2c93d50d40efff5f9c4d7c61d69b68179a663ba63d0c6ac38a5d8bbeb87f27",
+    "emoji-4-a1.png": "e360308ee5ff5d3833d6bcf7d53984b1c8cf1dcc9461be6eea6a91a64dfce5dc",
+    "emoji-4-a2.png": "5bf95be2b228fe708ad856bed6f68a35e13ce40e885e66f305f8b9942c17188c",
+    "emoji-5-a0.png": "2ddac855fb2f279f8219d0360456a70120633a5947ec212d71d137bdbbca69df",
+    "emoji-5-a1.png": "e59d3fb77db4c2eb9c2e7289249acb169b4e76ce32ef15272c9fb54410e4e3aa",
+    "emoji-5-a2.png": "df26a25d333a75d9bce0e7ea99c215586e17048692f4b8b1952c0f1fa9bcfe82"
+  },
+  "hostOs": "windows",
+  "dartRuntime": "3.13.7 (stable) (Thu Oct 22 14:28:57 2026 -0700) on \"windows_x64\"",
+  "renderer": "Unchanged Dart; embedded Inter plus host fallback; no geometry AA/grid",
+  "scope": "Host-dependent emoji reference; existing Inter zero-tolerance corpus remains authoritative",
+  "nativeValidated": false
+}

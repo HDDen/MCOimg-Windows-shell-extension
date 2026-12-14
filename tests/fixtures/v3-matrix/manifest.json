@@ -1,0 +1,28 @@
+{
+  "schema": 1,
+  "cases": 47168,
+  "binarySha256": "c0e03d9dda8a98ad676a4c8ae08bafca20417841c1dcdf0b83810276aab5f6ed",
+  "sources": {
+    "lib/helpers/mcoimg_v3_codec.dart": "a284bcec7b9040e5fe85fb9419b85f357cfea97a9e759cc43b46226dd39e9c87",
+    "lib/helpers/mcoimg_palette.dart": "0f4301aa6806310bf0be302caea3c3de887edd874385e633e5de90c4f22aea42",
+    "lib/helpers/mcoimg_dynamic_palettes.dart": "20ebe19bbf297ff8bfe8da590ae1ea08809817c46c61550ac8a9b7e17551a665",
+    "lib/helpers/mcoimg_types.dart": "fcbae7f2d34057824721c8c218d8fe3cce96c1ca09c2bfcca9a81a98db23495b",
+    "test/tools/export_mcoimg_shell_v3_matrix_test.dart": "d3825d2b8607983d561ae6b394478bfed9c49f61e8c1de02824f72bb75b218b4"
+  },
+  "counts": {
+    "c1": 128,
+    "c2": 3712,
+    "c3": 3136,
+    "c4": 3136,
+    "c5": 35328,
+    "c0": 1728
+  },
+  "coverageComplete": false,
+  "scope": "2x2, two profile colors, all profiles/algorithm families/scans, block/bounds/regions, region header flags, transparency and implicit white where allowed",
+  "remaining": [
+    "nontrivial dimensions and palette cardinalities",
+    "all predictor/mask/plane body forms",
+    "malformed branch corpus",
+    "solid containers use the existing seed/literal tests"
+  ]
+}

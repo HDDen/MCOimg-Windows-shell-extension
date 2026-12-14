@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "cases": 400,
+  "binarySha256": "9e6b4ab9f16eb46eef31fca5c18306964c1dd1604ace731e9fd288d5dd3fe011",
+  "sources": {
+    "lib/helpers/mcoimg_v3_codec.dart": "a284bcec7b9040e5fe85fb9419b85f357cfea97a9e759cc43b46226dd39e9c87",
+    "lib/helpers/mcoimg_v4_codec.dart": "76c8b59532084ebeb2cef8c1abb30bee8127a42ac3c501a4f5e1cb6fcafa820a",
+    "lib/helpers/mcoimg_v4_model.dart": "4c12e2a8cbb89e0d36fa4c6090f30f331812ca71f150eae250f62f77b6837317",
+    "lib/helpers/mcoimg_palette.dart": "0f4301aa6806310bf0be302caea3c3de887edd874385e633e5de90c4f22aea42",
+    "lib/helpers/mcoimg_dynamic_palettes.dart": "20ebe19bbf297ff8bfe8da590ae1ea08809817c46c61550ac8a9b7e17551a665",
+    "lib/helpers/mcoimg_types.dart": "fcbae7f2d34057824721c8c218d8fe3cce96c1ca09c2bfcca9a81a98db23495b",
+    "test/tools/export_mcoimg_shell_v4_raster_test.dart": "8c095d61a354acddcadfbd87490c965b93f521ac211de996537475f2842d7d28"
+  },
+  "paletteInputs": {
+    "mcoimg-windows/tests/fixtures/palettes/profile_0.mcoimg": "770949bdfb6b52392e75a1ffe3a2fcf8eaab6448a8bfc83bfcf501e6d6e15bbc",
+    "mcoimg-windows/tests/fixtures/palettes/profile_1.mcoimg": "d7e0fcd7d7c9a8611a1ad3c9162535f087e8e1f41b7ce7560f623d3c126965e6",
+    "mcoimg-windows/tests/fixtures/palettes/profile_2.mcoimg": "401a84935244fd696448c317bb84b31cbd7f506a9f6ca93732944fbb7bd08819",
+    "mcoimg-windows/tests/fixtures/palettes/profile_3.mcoimg": "278cc8280fdd43f0fe006a5bae320492d6c227d22a18e9e7520c67afde650f25",
+    "mcoimg-windows/tests/fixtures/palettes/profile_4.mcoimg": "7b7580594805f7148c4b2ab334a7c43c5120f616baa6682a28f07e838a97901c",
+    "mcoimg-windows/tests/fixtures/palettes/profile_5.mcoimg": "a83edfc87feb13eef8d11c3ded426b25b576494215d237a6a2a4d9f6e11634ba",
+    "mcoimg-windows/tests/fixtures/palettes/profile_6.mcoimg": "b6323fad013281eb2fdbcbc2f3da13c8a4da113830a3d584221a170915c26742",
+    "mcoimg-windows/tests/fixtures/palettes/profile_7.mcoimg": "0c7897b46481d3badb4c51fbfc93650ef79afadca634625e7772bb2e1c37f578",
+    "mcoimg-windows/tests/fixtures/palettes/profile_8.mcoimg": "525374cba9f0fc298005c021ab16ab82841c471d22f4cba95bb285d5271f8cb3",
+    "mcoimg-windows/tests/fixtures/palettes/profile_9.mcoimg": "8c67eb2eb8a1529fbf34e185728d1468a1d05d8b900b526c2effe837cc054d7d",
+    "mcoimg-windows/tests/fixtures/palettes/profile_10.mcoimg": "c5e42d54a2a9e172bc7002e6f7dc427463b94f07145cbfd9475a9835d9e7855a",
+    "mcoimg-windows/tests/fixtures/palettes/profile_11.mcoimg": "2853b0f965221f304bc8f4deaee9d7f5c19c3e9957e7479360e3e715998aa1cb",
+    "mcoimg-windows/tests/fixtures/palettes/profile_12.mcoimg": "7e87c634f0143cdcec59885590b39e34a035e9052c49c9844bba14c4cf024878",
+    "mcoimg-windows/tests/fixtures/palettes/profile_13.mcoimg": "a1c1deb843509918e7c2133868673839fe82e3ca79ee41c26da98176abc50a79",
+    "mcoimg-windows/tests/fixtures/palettes/profile_14.mcoimg": "b5d10051b13281916ce7b119fe89af4354789a1f4d03ace8a2990b357c505711",
+    "mcoimg-windows/tests/fixtures/palettes/profile_15.mcoimg": "5843fe9cb238405cffa6ee44bb2c1a35296eb645facf9530093cedf5fab528bf"
+  },
+  "coverageComplete": false,
+  "scope": "mixed layers, all profile colors, all v3 header high nibbles (bounds/scans/transparency/implicit white), order, overscan and vector-only history; structures, not rendered RGBA",
+  "remaining": [
+    "MCOtxt",
+    "native rendering",
+    "full malformed/resource-limit audit"
+  ]
+}

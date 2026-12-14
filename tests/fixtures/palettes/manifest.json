@@ -1,0 +1,171 @@
+{
+  "schema": 1,
+  "sources": {
+    "lib/helpers/mcoimg_palette.dart": "0f4301aa6806310bf0be302caea3c3de887edd874385e633e5de90c4f22aea42",
+    "lib/helpers/mcoimg_dynamic_palettes.dart": "20ebe19bbf297ff8bfe8da590ae1ea08809817c46c61550ac8a9b7e17551a665",
+    "lib/helpers/mcoimg_types.dart": "fcbae7f2d34057824721c8c218d8fe3cce96c1ca09c2bfcca9a81a98db23495b"
+  },
+  "description": "Independent rawGlobal field assembly; expected RGBA from canonical Dart palette constants",
+  "fixtures": [
+    {
+      "profile": 0,
+      "name": "mono",
+      "width": 2,
+      "height": 1,
+      "input": "profile_0.mcoimg",
+      "rgba": "profile_0.rgba",
+      "inputSha256": "770949bdfb6b52392e75a1ffe3a2fcf8eaab6448a8bfc83bfcf501e6d6e15bbc",
+      "rgbaSha256": "c9fa5b8296e4465091d7112f785f5909b7201afda9b98c3fffae87244919f114"
+    },
+    {
+      "profile": 1,
+      "name": "master4",
+      "width": 4,
+      "height": 1,
+      "input": "profile_1.mcoimg",
+      "rgba": "profile_1.rgba",
+      "inputSha256": "d7e0fcd7d7c9a8611a1ad3c9162535f087e8e1f41b7ce7560f623d3c126965e6",
+      "rgbaSha256": "066cab2d5b63b1b2bbb07906301bb00f98eeb6277b47d59b94c1604a4ffb65ed"
+    },
+    {
+      "profile": 2,
+      "name": "master8",
+      "width": 8,
+      "height": 1,
+      "input": "profile_2.mcoimg",
+      "rgba": "profile_2.rgba",
+      "inputSha256": "401a84935244fd696448c317bb84b31cbd7f506a9f6ca93732944fbb7bd08819",
+      "rgbaSha256": "d4eaa63a58caa1b550c60f9bb8a87c51c556b92c55b0f577f9b607f8baee7d6f"
+    },
+    {
+      "profile": 3,
+      "name": "master16",
+      "width": 16,
+      "height": 1,
+      "input": "profile_3.mcoimg",
+      "rgba": "profile_3.rgba",
+      "inputSha256": "278cc8280fdd43f0fe006a5bae320492d6c227d22a18e9e7520c67afde650f25",
+      "rgbaSha256": "7f3a158f57c407aa1ddf9cabeabe33ce3b5f9f8126b634424d8078bababa44f3"
+    },
+    {
+      "profile": 4,
+      "name": "master32",
+      "width": 32,
+      "height": 1,
+      "input": "profile_4.mcoimg",
+      "rgba": "profile_4.rgba",
+      "inputSha256": "7b7580594805f7148c4b2ab334a7c43c5120f616baa6682a28f07e838a97901c",
+      "rgbaSha256": "33bd0d6660e5a7eabad8d316d1617ac3532fb24a35287bf0778f34bc43416cfa"
+    },
+    {
+      "profile": 5,
+      "name": "master64",
+      "width": 64,
+      "height": 1,
+      "input": "profile_5.mcoimg",
+      "rgba": "profile_5.rgba",
+      "inputSha256": "a83edfc87feb13eef8d11c3ded426b25b576494215d237a6a2a4d9f6e11634ba",
+      "rgbaSha256": "e6688124f63ae750edfd8222cb7b108dbc3005c9f1bf4eb8b7d61035f9b0f609"
+    },
+    {
+      "profile": 6,
+      "name": "grayscale16",
+      "width": 16,
+      "height": 1,
+      "input": "profile_6.mcoimg",
+      "rgba": "profile_6.rgba",
+      "inputSha256": "b6323fad013281eb2fdbcbc2f3da13c8a4da113830a3d584221a170915c26742",
+      "rgbaSha256": "872016649c303441c6f31cdc2366f8845c4e38e0f190ec721e8fdb4ef439d70b"
+    },
+    {
+      "profile": 7,
+      "name": "grayscale32",
+      "width": 32,
+      "height": 1,
+      "input": "profile_7.mcoimg",
+      "rgba": "profile_7.rgba",
+      "inputSha256": "0c7897b46481d3badb4c51fbfc93650ef79afadca634625e7772bb2e1c37f578",
+      "rgbaSha256": "29628bc56bdc4e3930ecca6e868974746ec8aefa71d7161c592908173e0081e9"
+    },
+    {
+      "profile": 8,
+      "name": "grayscale8",
+      "width": 8,
+      "height": 1,
+      "input": "profile_8.mcoimg",
+      "rgba": "profile_8.rgba",
+      "inputSha256": "525374cba9f0fc298005c021ab16ab82841c471d22f4cba95bb285d5271f8cb3",
+      "rgbaSha256": "f5e86eb759f6bd75f718f3647ba2c8b0961d800dcbf7f12618e54e5570a5212f"
+    },
+    {
+      "profile": 9,
+      "name": "dynamicGlobal8",
+      "width": 8,
+      "height": 1,
+      "input": "profile_9.mcoimg",
+      "rgba": "profile_9.rgba",
+      "inputSha256": "8c67eb2eb8a1529fbf34e185728d1468a1d05d8b900b526c2effe837cc054d7d",
+      "rgbaSha256": "d4eaa63a58caa1b550c60f9bb8a87c51c556b92c55b0f577f9b607f8baee7d6f"
+    },
+    {
+      "profile": 10,
+      "name": "dynamicGlobal16",
+      "width": 16,
+      "height": 1,
+      "input": "profile_10.mcoimg",
+      "rgba": "profile_10.rgba",
+      "inputSha256": "c5e42d54a2a9e172bc7002e6f7dc427463b94f07145cbfd9475a9835d9e7855a",
+      "rgbaSha256": "7f3a158f57c407aa1ddf9cabeabe33ce3b5f9f8126b634424d8078bababa44f3"
+    },
+    {
+      "profile": 11,
+      "name": "dynamicGlobal32",
+      "width": 32,
+      "height": 1,
+      "input": "profile_11.mcoimg",
+      "rgba": "profile_11.rgba",
+      "inputSha256": "2853b0f965221f304bc8f4deaee9d7f5c19c3e9957e7479360e3e715998aa1cb",
+      "rgbaSha256": "33bd0d6660e5a7eabad8d316d1617ac3532fb24a35287bf0778f34bc43416cfa"
+    },
+    {
+      "profile": 12,
+      "name": "dynamicGlobal64",
+      "width": 64,
+      "height": 1,
+      "input": "profile_12.mcoimg",
+      "rgba": "profile_12.rgba",
+      "inputSha256": "7e87c634f0143cdcec59885590b39e34a035e9052c49c9844bba14c4cf024878",
+      "rgbaSha256": "e6688124f63ae750edfd8222cb7b108dbc3005c9f1bf4eb8b7d61035f9b0f609"
+    },
+    {
+      "profile": 13,
+      "name": "dynamicGlobal128",
+      "width": 128,
+      "height": 1,
+      "input": "profile_13.mcoimg",
+      "rgba": "profile_13.rgba",
+      "inputSha256": "a1c1deb843509918e7c2133868673839fe82e3ca79ee41c26da98176abc50a79",
+      "rgbaSha256": "7d5766909d9e961b822cd0af0750633e5e35c4e8d2d8dba917dddfcec5876fed"
+    },
+    {
+      "profile": 14,
+      "name": "dynamicGlobal256",
+      "width": 256,
+      "height": 1,
+      "input": "profile_14.mcoimg",
+      "rgba": "profile_14.rgba",
+      "inputSha256": "b5d10051b13281916ce7b119fe89af4354789a1f4d03ace8a2990b357c505711",
+      "rgbaSha256": "d62f4b2a9dafb0c3007e189c1a96637a2739ac852b23adc4cb505c87e8451afb"
+    },
+    {
+      "profile": 15,
+      "name": "dynamicGlobal512",
+      "width": 256,
+      "height": 2,
+      "input": "profile_15.mcoimg",
+      "rgba": "profile_15.rgba",
+      "inputSha256": "5843fe9cb238405cffa6ee44bb2c1a35296eb645facf9530093cedf5fab528bf",
+      "rgbaSha256": "88504a89aee2c19c8dc4bd6b1ef1cdb3e0af932f0d9d53953e4157c4c2b5ac1e"
+    }
+  ]
+}

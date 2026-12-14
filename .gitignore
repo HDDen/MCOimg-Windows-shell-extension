@@ -1,0 +1,8 @@
+/build/
+/out/
+/tests/fixtures/.staging-*/
+
+/build-before-move/
+/package/
+__pycache__/
+*.pyc

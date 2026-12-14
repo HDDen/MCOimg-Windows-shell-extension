@@ -1,0 +1,22 @@
+{
+  "schema": 1,
+  "cases": 272,
+  "binarySha256": "36280807db6e8e29662cf99241dff3f55513ce27485ef01d0d187db608865e9c",
+  "sources": {
+    "lib/helpers/mcoimg_v4_codec.dart": "76c8b59532084ebeb2cef8c1abb30bee8127a42ac3c501a4f5e1cb6fcafa820a",
+    "lib/helpers/mcoimg_v4_model.dart": "4c12e2a8cbb89e0d36fa4c6090f30f331812ca71f150eae250f62f77b6837317",
+    "lib/helpers/mcoimg_palette.dart": "0f4301aa6806310bf0be302caea3c3de887edd874385e633e5de90c4f22aea42",
+    "lib/helpers/mcoimg_dynamic_palettes.dart": "20ebe19bbf297ff8bfe8da590ae1ea08809817c46c61550ac8a9b7e17551a665",
+    "lib/helpers/mcoimg_types.dart": "fcbae7f2d34057824721c8c218d8fe3cce96c1ca09c2bfcca9a81a98db23495b",
+    "test/tools/export_mcoimg_shell_v4_commands_test.dart": "4fa3cae3377a5bd456a2031a3f419865bcbac826c786cde7eba5bed91b08a0fa"
+  },
+  "coverageComplete": false,
+  "scope": "base vector opcodes/styles/repeats, every profile, 8x8; structural snapshots, not RGBA",
+  "remaining": [
+    "extended commands",
+    "mixed/raster",
+    "MCOtxt",
+    "native rendering",
+    "full malformed/resource-limit audit"
+  ]
+}

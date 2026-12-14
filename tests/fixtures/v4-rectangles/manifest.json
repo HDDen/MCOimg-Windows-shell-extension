@@ -1,0 +1,24 @@
+{
+  "schema": 1,
+  "cases": 1516,
+  "binarySha256": "c1b83046b8b679745203996e5dd52c174b74344b79b4e41db16aa77f8e164409",
+  "sources": {
+    "lib/helpers/mcoimg_v4_codec.dart": "76c8b59532084ebeb2cef8c1abb30bee8127a42ac3c501a4f5e1cb6fcafa820a",
+    "lib/helpers/mcoimg_v4_model.dart": "4c12e2a8cbb89e0d36fa4c6090f30f331812ca71f150eae250f62f77b6837317",
+    "lib/helpers/mcoimg_palette.dart": "0f4301aa6806310bf0be302caea3c3de887edd874385e633e5de90c4f22aea42",
+    "lib/helpers/mcoimg_dynamic_palettes.dart": "20ebe19bbf297ff8bfe8da590ae1ea08809817c46c61550ac8a9b7e17551a665",
+    "lib/helpers/mcoimg_types.dart": "fcbae7f2d34057824721c8c218d8fe3cce96c1ca09c2bfcca9a81a98db23495b",
+    "lib/widgets/mco_image_v4_view.dart": "52da1a000bf32fab6904ac6410fbe9c0219bfa77fb16b3377be3d99e8b98cbde",
+    "test/tools/export_mcoimg_shell_v4_rectangles_test.dart": "efe4aad1dbaa8cd0faac52038f0e10c43ca5de6635a462d77ad07f2af2e4d561"
+  },
+  "renderer": "Dart 256x256, no AA/grid/selection, mono white/black with transparent/white/black background",
+  "record": "u16 name length/name, u32 input length/input, u16 width/height; per row u16 run count, runs of u16 length/u8 tag (0 transparent, 1 white, 2 black)",
+  "coverageComplete": false,
+  "scope": "12 rectangle geometries, four fill/stroke states, axis and diamond strokes at every width 1..256, boundary/overscan/derived-corner/degenerate cases",
+  "remaining": [
+    "other sizes/profiles/coordinates",
+    "arbitrary paths and joins",
+    "ellipses/waves/glyphs",
+    "native rectangle rendering"
+  ]
+}
